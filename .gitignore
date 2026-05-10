@@ -1,0 +1,9 @@
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# Backup files possibly created by setup-hibernate.sh
+*.backup-*
